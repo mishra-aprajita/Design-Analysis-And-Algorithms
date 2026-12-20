@@ -12,3 +12,12 @@ while i <= n:
     i = i + 1
 
 print("k =", k)
+
+
+
+# Space Complexity:O(1), because only a fixed number of variables are used.
+
+# Remember for exams:
+# - i = i + 1 → O(n)
+# - j = j * 2 → (O(log n))
+# - Nested loops → Multiply complexities.
